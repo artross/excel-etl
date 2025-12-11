@@ -1,0 +1,62 @@
+# =============== БИНАРНИКИ И СБОРКИ ===============
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+build/
+dist/
+
+# =============== ЗАВИСИМОСТИ ===============
+vendor/
+
+# =============== ЛОГИ И ВРЕМЕННЫЕ ФАЙЛЫ ===============
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+debug.log
+profile.pprof
+
+# =============== IDE И РЕДАКТОРЫ ===============
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# =============== СЕКРЕТЫ ===============
+# Критически важно! Никогда не коммитьте секреты
+.env
+*.env
+config/*.secret
+config/*.yaml
+config/*.json
+secrets/
+keys/
+*.pem
+*.key
+*.crt
+*.pfx
+passwords.txt
+credentials.json
+azureauth.json
+aws/
+
+# =============== ТЕСТЫ ===============
+coverage.out
+coverage.html
+*_test.go
+
+# =============== WINDOWS-СПЕЦИФИКА ===============
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# =============== КЭШ ===============
+.cache/
+go-build/
