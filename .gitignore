@@ -43,13 +43,12 @@ keys/
 *.pfx
 passwords.txt
 credentials.json
-azureauth.json
-aws/
 
-# =============== ТЕСТЫ ===============
-coverage.out
-coverage.html
-*_test.go
+# =============== ТЕСТЫ И CODE-COVERAGE ===============
+*.out
+coverage.*
+*.coverprofile
+profile.cov
 
 # =============== WINDOWS-СПЕЦИФИКА ===============
 Thumbs.db
@@ -60,3 +59,10 @@ $RECYCLE.BIN/
 # =============== КЭШ ===============
 .cache/
 go-build/
+
+# Test binary, built with `go test -c`
+*.test
+
+# Go workspace file
+go.work
+go.work.sum
