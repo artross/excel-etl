@@ -19,7 +19,7 @@ type ExcelStreamReader struct {
 	file       *excelize.File
 	rows       *excelize.Rows
 	sheetName  string
-	mu         sync.Mutex // Защита от конкурентного доступа
+	mu         sync.Mutex
 	closed     bool
 	currentRow int
 }
